@@ -30,9 +30,12 @@ export const EXPERIENCE: Experience[] = [
     location: "Dubai, UAE",
     type: "Remote",
     bullets: [
-      "Work directly with private-equity funds and their portfolio companies — building internal tools, modernizing legacy systems, and streamlining the workflows they run day to day.",
+      "AI talent-review platform for a PE fund: turns colleague feedback and recorded review calls into versioned, Word-exportable reports; deterministic routing and counting in code with a single LLM call for prose, contradiction detection, and an EU-resident audio pipeline (Vertex Gemini + Speech-to-Text, chunked background workers) with speaker identification, on Supabase with row-level security throughout.",
+      "AI due diligence on a property manager: restored a 783-table legacy ERP onto Azure behind a read-only query layer for Claude, and indexed the target's data rooms to show only 2% of expected emails had ever been exported.",
+      "Back-office automation for a facility-services portco: connected shared Outlook mailboxes via Microsoft Graph and used AI to reconstruct the jobs buried in years of email into a live ticket register, with closure tracking, SLA extraction, per-message translation and human-approved actions.",
+      "GTM Ops: agentic account-research platform behind a 32-tool MCP server and Slack assistant that profiles a company or PE fund and auto-builds a branded, role-based demo app per prospect, shipped via automated checks and merged PRs.",
     ],
-    tech: ["TypeScript", "Node.js", "React", "LLMs", "RAG", "Private Markets"],
+    tech: ["TypeScript", "React", "Supabase", "Vertex AI", "Claude Agents", "MCP", "Microsoft Graph", "SQL Server"],
     accent: "#047857",
   },
   {
